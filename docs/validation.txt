@@ -1,0 +1,22 @@
+local validation: 2026-12-07
+
+python 3.12.14; pinned core packages and a saved environment constraint list.
+
+notebook: 29 code cells executed in order from a fresh kernel, with outputs saved and no cell errors. 20 board answers, 20 question figures and four exploratory figures.
+
+clean clone: cloned the local git repository into a separate temporary folder, created a new virtual environment, installed requirements-dev.txt with requirements-lock.txt constraints, and copied the seven original course csv files as described in the readme. the notebook, pdf build and metadata cleanup all ran successfully in that clone. all aggregate csv tables and the complete analysis_results.json matched the original run exactly. this was a local test, not a github actions job.
+
+pytest: 6 passed. tests cover order grain, late date logic, sales/value reconciliation, the conflicting line key, sequential notebook execution, all 20 answers, all question figures, the one-page pdf and aggregate privacy.
+ruff: all checks passed on src and tests.
+pyright: zero errors and zero warnings on src, using the project interpreter.
+original starter tests: 3 passed, 2 skipped because instructor-only ground truth was not supplied.
+
+sql: six local sqlite exploration queries executed; every order value and sales gmv agree between sql and pandas. postgresql equivalents are saved but were not executed on neon.
+
+pdf: one page, visually checked after rendering. lowercase english body, french key figures and question references. document metadata is empty. all 24 figures were visually checked; updated figures were checked again.
+
+source inspection: no suspicious invisible, white or tiny text runs found in either brief pdf. rtf hidden-text and html tab/quiz behaviour were checked. details are in source_checks.txt.
+
+optional notebook execution metadata and png text metadata were removed. minimal python kernel information remains for running the notebook. no private machine paths, credentials or generator labels were found in the public text outputs.
+
+limits: no neon credentials, no cloud deployments, no classmate peer check. source rows and the local order fact are not committed to github; they stay in the private hand-in zip.
