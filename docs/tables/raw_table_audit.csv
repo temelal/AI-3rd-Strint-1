@@ -1,0 +1,8 @@
+,rows,columns,exact_duplicates
+customers,32000,6,0
+sellers,1200,4,0
+products,4000,6,0
+orders,75300,11,300
+order_items,101085,7,499
+payments,76134,5,0
+reviews,48429,5,0

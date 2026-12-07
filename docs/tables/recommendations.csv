@@ -1,0 +1,12 @@
+,action,impact,effort,questions,expected_effect_to_test,impact_per_effort
+1,use regional delivery dates,5,2,q12-q13,target at least 90% on time in a future pilot,2.5
+2,review the slow-approval queue daily,5,2,q16,reduce exposure to the over-48-hour risk group,2.5
+3,ask the troubled seller for a recovery plan,5,2,q10-q11,bring monthly delivery back inside its 2024 limit,2.5
+4,audit furniture and packaging,4,2,q19-q20,reduce damage and low-score complaints,2.0
+5,test a different welcome offer,4,3,q7,improve fixed-window repeat rate without harming margin,1.3333333333333333
+6,protect the top seller relationships,4,3,q10,reduce concentrated supply risk,1.3333333333333333
+7,add weekend and q4 delivery capacity,4,3,q15,test whether the adjusted delay can be reduced,1.3333333333333333
+8,keep laurier in the fulfillment review,4,3,q14,compare within-region speed and fully loaded costs,1.3333333333333333
+9,randomise the bnpl offer among eligible checkouts,3,3,q18,measure conversion and contribution margin,1.0
+10,check category freight economics,3,3,q9-q19,reduce high freight burden where margin supports it,1.0
+11,avoid channel or credit targeting from baskets alone,2,2,q3-q17,avoid spending on a small or unclear basket effect,1.0

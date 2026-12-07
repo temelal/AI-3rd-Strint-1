@@ -1,0 +1,4 @@
+,population,orders,reviewed,review_coverage
+0,all cleaned orders,75000,48369,0.64492
+1,sale orders,71695,48369,0.6746495571518237
+2,valid delivered sales,69173,48329,0.698668555650326

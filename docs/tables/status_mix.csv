@@ -1,0 +1,6 @@
+order_status,orders,value
+delivered,69223,17547695.47
+canceled,2593,694016.77
+shipped,2107,538476.09
+unavailable,712,172718.77
+processing,365,98477.88

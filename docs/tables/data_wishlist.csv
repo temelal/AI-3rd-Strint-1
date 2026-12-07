@@ -1,0 +1,13 @@
+,missing_data,why_it_matters,questions
+0,"item cost, fees, refunds and seller commission",turn gmv into contribution margin,"q1, q9, q17"
+1,checkout visitors and abandoned baskets,"measure conversion, not only completed orders","q3, q18"
+2,random bnpl offer assignment and eligibility logs,separate causal lift from customer selection,q18
+3,"promo assignment, offer cost and acquisition campaign",test repeat behaviour and acquisition economics,q7
+4,approval event log and failure reason,find where the over-48-hour queue starts,q16
+5,cancellation reason and refund amount,estimate recoverable value rather than gross baskets,q16
+6,"carrier scans, route and warehouse handoffs",locate remote and weekend bottlenecks,q11-q15
+7,actual delivery cost and warehouse cost per order,compare fulfillment margin within region,"q9, q14"
+8,"item-level review, return and damage reason","separate product, packaging and delivery problems",q19-q20
+9,random customer survey invitations and responses,measure review selection and satisfaction coverage,q19-q20
+10,technical incident logs and page traffic,check whether the empty date was a real outage,q2
+11,longer purchase history and customer consent status,check durable retention and lawful follow-up,q5-q8

@@ -1,0 +1,11 @@
+source and hidden-text checks
+
+read both rtf instruction files, the brief, all roadmap steps and all 20 questions, and both lectures. the roadmap steps and questions were stored in javascript arrays, so reading only visible html text would miss them.
+
+checked both copies of the brief for invisible text rendering, white text and effective font sizes below 5 pt. no suspicious text runs found. actual text sizes range from 10.08 to 22.08 pt. the pdf uses a scaled text matrix, so its internal 1 pt font setting is not tiny text on the page.
+
+checked rtf hidden-text controls, font sizes and colour references. no hidden runs or tiny fonts found; body text uses automatic colour at 12 pt.
+
+checked html inline styles and reviewed its hidden sections. display:none is used for navigation tabs and quiz explanations. no instruction from a hidden style was adopted as an analysis requirement.
+
+only new analysis files are in this submission; the original instructor documents were not modified or copied into the hand-in. document author, producer and timestamp fields are removed from the summary pdf. notebook execution timestamps are removed; minimal python kernel information stays so it can run. no private machine paths or customer rows are published.

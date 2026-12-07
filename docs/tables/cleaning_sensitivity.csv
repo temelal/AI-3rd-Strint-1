@@ -1,0 +1,5 @@
+,scenario,gmv_cad
+0,raw export line total on sales,21071875.45
+1,clean category median freight,18184649.44
+2,clean negative freight set zero,18184344.150000002
+3,clean negative freight absolute value,18184659.180000003

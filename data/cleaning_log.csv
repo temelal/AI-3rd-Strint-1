@@ -1,0 +1,29 @@
+table,issue,rows,action
+customers,exact duplicate rows,0,keep one identical row
+sellers,exact duplicate rows,0,keep one identical row
+products,exact duplicate rows,0,keep one identical row
+orders,exact duplicate rows,300,keep one identical row
+order_items,exact duplicate rows,499,keep one identical row
+order_items,conflicting duplicate line key,1,keep the observed valid negotiated price when all other fields match
+payments,exact duplicate rows,0,keep one identical row
+reviews,exact duplicate rows,0,keep one identical row
+products,category spelling variants,125,"standardise accents, case and category names"
+customers,montréal spelling variants,1380,normalise to montréal
+orders,orphan customer_id,0,exclude orphan rows from joins; none if zero
+order_items,orphan order_id,0,exclude orphan rows from joins; none if zero
+order_items,orphan product_id,0,exclude orphan rows from joins; none if zero
+order_items,orphan seller_id,0,exclude orphan rows from joins; none if zero
+payments,orphan order_id,0,exclude orphan rows from joins; none if zero
+reviews,orphan order_id,0,exclude orphan rows from joins; none if zero
+order_items,placeholder unit price in deduplicated export,25,one recovered from matching line; remaining placeholders use product list_price
+order_items,placeholder prices requiring list-price estimate,24,replace with product list_price; true negotiated price unavailable
+order_items,zero or negative quantity,40,exclude line; unknown true quantity
+order_items,negative freight,30,replace with valid category median; compare zero and absolute value
+orders,impossible delivery sequence,50,set delivered_ts missing; keep order for money totals
+orders,missing approval timestamp,175,keep missing; do not call these fast approvals
+orders,orders without payment,150,keep sales value from items; label payment unknown
+orders,orders without valid lines,23,keep order but exclude from value metrics
+reviews,reviews on canceled or unavailable orders,60,exclude from satisfaction analysis
+customers,missing postal fsa,800,keep missing; no postcode imputation
+reviews,missing review comment,29559,keep score; do not invent text
+reviews,additional reviews per order,0,use latest timestamp then review_id
