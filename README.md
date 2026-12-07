@@ -23,7 +23,7 @@ use python 3.12. the private hand-in zip contains the original seven csv files i
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -c requirements-lock.txt
 python -m ipykernel install --prefix .venv --name python3 --display-name 'python 3'
 python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 notebooks/eda_place_laurier.ipynb
 python src/create_summary.py
@@ -33,7 +33,7 @@ python src/clean_metadata.py
 or open `jupyter lab` and restart the notebook kernel, run all cells, then save. the notebook works from the project root or the notebooks folder. it rebuilds the local order fact parquet, figures and aggregate tables. random resampling uses seed 6414016. core versions are pinned in requirements.txt and the tested environment is recorded in requirements-lock.txt.
 
 ```bash
-python -m pip install -r requirements-dev.txt
+python -m pip install -r requirements-dev.txt -c requirements-lock.txt
 python -m pytest -q
 python -m ruff check src tests
 python -m pyright --pythonpath .venv/bin/python src
